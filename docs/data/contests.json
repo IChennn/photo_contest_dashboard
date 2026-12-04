@@ -1,67 +1,7 @@
 {
-  "updatedAt": "2026-12-02T20:44:10Z",
-  "count": 624,
+  "updatedAt": "2026-12-04T00:21:15Z",
+  "count": 629,
   "contests": [
-    {
-      "id": "9408ecbd5f",
-      "name": "第5回 Webikeフォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.webike.net/special/community/photo-contest/",
-      "deadline": "2026-12-03",
-      "deadlineText": "2026年12月3日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "a1a1b5bd9e",
-      "name": "令和8年度 好古園フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.himeji-machishin.jp/ryokka/kokoen/contest/index.html",
-      "deadline": "2026-12-03",
-      "deadlineText": "2026年12月3日",
-      "prize": "5万円",
-      "notes": null
-    },
-    {
-      "id": "5eaa1c6f95",
-      "name": "第9回 サンデー山口 2027年新年写真コンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.sunday-yamaguchi.co.jp/shinnen/2027_shinnen_photo_recruit",
-      "deadline": "2026-12-03",
-      "deadlineText": "2026年12月3日",
-      "prize": "3万円",
-      "notes": null
-    },
-    {
-      "id": "afdeb4505e",
-      "name": "サンデー山口 2027年 新年写真コンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/sunday-yamaguchi-shinnen-photo-2026/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/sunday-yamaguchi-shinnen-photo-2026/",
-      "deadline": "2026-12-03",
-      "deadlineText": "2026年12月03日",
-      "prize": "3万円",
-      "notes": null
-    },
     {
       "id": "ebb0a5882f",
       "name": "広報みたね表紙フォトコンテスト2026",
@@ -1973,6 +1913,21 @@
       "notes": null
     },
     {
+      "id": "8b3d2c493e",
+      "name": "第18回 水元かわせみの里フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.city.katsushika.lg.jp/kurashi/1000062/1030304/1023066.html",
+      "deadline": "2026-12-25",
+      "deadlineText": "2026年12月25日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "96622c3936",
       "name": "第46回 さがみはら観光写真コンテスト",
       "sources": [
@@ -2656,6 +2611,21 @@
       "notes": null
     },
     {
+      "id": "def74c5c92",
+      "name": "YAMAPフォトコンテスト 2026",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://yamap.com/campaigns/4005",
+      "deadline": "2026-12-31",
+      "deadlineText": "2026年12月31日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "7a70c4d68a",
       "name": "新ひだか町20周年記念フォトコンテスト",
       "sources": [
@@ -2683,6 +2653,21 @@
       "deadline": "2026-12-31",
       "deadlineText": "2026年12月31日",
       "prize": "2万円",
+      "notes": null
+    },
+    {
+      "id": "d2bac7612a",
+      "name": "第14回 みやぎのふるさと農美里(のんびり)フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://mlw.or.jp/features/nonbiri/",
+      "deadline": "2026-12-31",
+      "deadlineText": "2026年12月31日",
+      "prize": "50,000円",
       "notes": null
     },
     {
@@ -3590,6 +3575,21 @@
       "notes": null
     },
     {
+      "id": "637a3829e2",
+      "name": "第11回 萌写萌写フォトコンテスト 2026",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/media-arts-photo-2026/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/media-arts-photo-2026/",
+      "deadline": "2026-12-31",
+      "deadlineText": "2026年12月31日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "83da24193a",
       "name": "「KYOの歯（vol.10）」表紙写真公募",
       "sources": [
@@ -3632,21 +3632,6 @@
       "deadline": "2026-12-31",
       "deadlineText": "2026年12月31日",
       "prize": "5万円",
-      "notes": null
-    },
-    {
-      "id": "637a3829e2",
-      "name": "第11回 萌写萌写フォトコンテスト 2026",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/media-arts-photo-2026/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/media-arts-photo-2026/",
-      "deadline": "2026-12-31",
-      "deadlineText": "2026年12月31日",
-      "prize": null,
       "notes": null
     },
     {
@@ -4035,6 +4020,10 @@
         {
           "name": "フォトセカイ",
           "url": "https://photosekai.com/post/photocontestlist/"
+        },
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/yamaguchi-tennen-kinenbutsu-photo-2027/"
         }
       ],
       "entryUrl": "https://tennen-kinenbutsu.pref.yamaguchi.lg.jp/",
@@ -4194,21 +4183,6 @@
       "notes": null
     },
     {
-      "id": "f34f63b3e3",
-      "name": "第8回 丹波アートコンペティション",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/tamba-art-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/tamba-art-2027/",
-      "deadline": "2027-01-08",
-      "deadlineText": "2027年01月08日",
-      "prize": "10万円",
-      "notes": null
-    },
-    {
       "id": "cf0b4e3223",
       "name": "第10回 考古学写真甲子園「古墳のある風景」を撮ろう Ⅷ《小・中・高校生、学生限定》",
       "sources": [
@@ -4221,6 +4195,21 @@
       "deadline": "2027-01-08",
       "deadlineText": "2027年01月08日",
       "prize": null,
+      "notes": null
+    },
+    {
+      "id": "f34f63b3e3",
+      "name": "第8回 丹波アートコンペティション",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/tamba-art-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/tamba-art-2027/",
+      "deadline": "2027-01-08",
+      "deadlineText": "2027年01月08日",
+      "prize": "10万円",
       "notes": null
     },
     {
@@ -4404,6 +4393,21 @@
       "notes": null
     },
     {
+      "id": "45069ac8ce",
+      "name": "木更津観光写真コンクール2026",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kisarazu.gr.jp/?p=we-page-entry&spot=618389&cat=13945&pageno=4",
+      "deadline": "2027-01-11",
+      "deadlineText": "2027年1月11日",
+      "prize": "30,000円",
+      "notes": null
+    },
+    {
       "id": "ab32d3ba0a",
       "name": "第3回 伝えたい東京のみどり写真コンテスト",
       "sources": [
@@ -4543,6 +4547,36 @@
       "notes": null
     },
     {
+      "id": "c5f7d7bb9f",
+      "name": "秋芳洞光響Fantasy　Instagramフォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://karusuto.com/event/kokyofaantasy-instagram-kp/",
+      "deadline": "2027-01-11",
+      "deadlineText": "2027年1月11日",
+      "prize": "10,000円",
+      "notes": null
+    },
+    {
+      "id": "a1b0f998db",
+      "name": "第2回「ネオ電」フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://kyushu-neoden.com/",
+      "deadline": "2027-01-11",
+      "deadlineText": "2027年1月11日",
+      "prize": "50,000円",
+      "notes": null
+    },
+    {
       "id": "6d3c0ceb23",
       "name": "門司港レトロイルミネーション フォトコンテスト",
       "sources": [
@@ -4582,6 +4616,21 @@
         }
       ],
       "entryUrl": "https://lumisatsuma.com/photo/",
+      "deadline": "2027-01-11",
+      "deadlineText": "2027年1月11日",
+      "prize": null,
+      "notes": null
+    },
+    {
+      "id": "687c525616",
+      "name": "伊佐フォトコンテスト2026",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://isa-kanko.com/2026/12/02/isa-photo-contest2026/",
       "deadline": "2027-01-11",
       "deadlineText": "2027年1月11日",
       "prize": null,
@@ -4746,21 +4795,6 @@
       "notes": null
     },
     {
-      "id": "308653cc3c",
-      "name": "第4回 日本水中フォトコンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/jp-underwater-photo-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/jp-underwater-photo-2027/",
-      "deadline": "2027-01-12",
-      "deadlineText": "2027年01月12日",
-      "prize": "50万円",
-      "notes": null
-    },
-    {
       "id": "3c4f96555c",
       "name": "第52回 2027 JPS展",
       "sources": [
@@ -4773,6 +4807,21 @@
       "deadline": "2027-01-12",
       "deadlineText": "2027年01月12日",
       "prize": "60万円",
+      "notes": null
+    },
+    {
+      "id": "308653cc3c",
+      "name": "第4回 日本水中フォトコンテスト",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/jp-underwater-photo-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/jp-underwater-photo-2027/",
+      "deadline": "2027-01-12",
+      "deadlineText": "2027年01月12日",
+      "prize": "50万円",
       "notes": null
     },
     {
@@ -5279,6 +5328,21 @@
       "notes": null
     },
     {
+      "id": "40f0438197",
+      "name": "ブラックミストフォトコンテスト 2026",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kenko-tokina.co.jp/contest/blackmist/2026/",
+      "deadline": "2027-01-17",
+      "deadlineText": "2027年1月17日",
+      "prize": "5万円",
+      "notes": null
+    },
+    {
       "id": "635372e209",
       "name": "新庄市立図書館 フォト&ひとことエッセイコンテスト 2026",
       "sources": [
@@ -5384,21 +5448,6 @@
       "notes": null
     },
     {
-      "id": "dd967c9729",
-      "name": "徳島県南「牟岐町×美波町」フォトコンテスト 2026",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/tokushima-mugi-minami-photo-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/tokushima-mugi-minami-photo-2027/",
-      "deadline": "2027-01-17",
-      "deadlineText": "2027年01月17日",
-      "prize": "3万円",
-      "notes": null
-    },
-    {
       "id": "f8234bec3d",
       "name": "パロマ 笑顔プロジェクト 第11回 フォトコンテスト「つづく。つながる。笑顔の輪。」",
       "sources": [
@@ -5411,6 +5460,21 @@
       "deadline": "2027-01-17",
       "deadlineText": "2027年01月17日",
       "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "dd967c9729",
+      "name": "徳島県南「牟岐町×美波町」フォトコンテスト 2026",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/tokushima-mugi-minami-photo-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/tokushima-mugi-minami-photo-2027/",
+      "deadline": "2027-01-17",
+      "deadlineText": "2027年01月17日",
+      "prize": "3万円",
       "notes": null
     },
     {
@@ -5590,6 +5654,21 @@
       "entryUrl": "https://fruit-flowerpark.jp/binegiphoto/",
       "deadline": "2027-01-23",
       "deadlineText": "2027年1月23日",
+      "prize": null,
+      "notes": null
+    },
+    {
+      "id": "5d6f35f35a",
+      "name": "雪の造形フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kodomo.or.jp/news/20261203_3902.php",
+      "deadline": "2027-01-24",
+      "deadlineText": "2027年1月24日",
       "prize": null,
       "notes": null
     },
@@ -6600,6 +6679,21 @@
       "notes": null
     },
     {
+      "id": "c657d5dfff",
+      "name": "第15回 津久井湖記念館フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.samaria.com/tukuiko/event.htm",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "4623cb25bf",
       "name": "第26回 胎内写真コンテスト",
       "sources": [
@@ -7215,36 +7309,6 @@
       "notes": null
     },
     {
-      "id": "9837d9783e",
-      "name": "第19回 「鉄鋼スラグ製品と海と森」アートコンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/",
-      "deadline": "2027-01-31",
-      "deadlineText": "2027年01月31日",
-      "prize": "10万円",
-      "notes": null
-    },
-    {
-      "id": "ebc8e6e163",
-      "name": "第3回 思い出の賞状コンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/",
-      "deadline": "2027-01-31",
-      "deadlineText": "2027年01月31日",
-      "prize": "3万円",
-      "notes": null
-    },
-    {
       "id": "045ba0af6d",
       "name": "令和8年度 白い森の国“ふるさとおぐに”フォトコンテスト",
       "sources": [
@@ -7254,6 +7318,21 @@
         }
       ],
       "entryUrl": "https://compe.japandesign.ne.jp/oguni-yamagata-2027/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年01月31日",
+      "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "9837d9783e",
+      "name": "第19回 「鉄鋼スラグ製品と海と森」アートコンテスト",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/",
       "deadline": "2027-01-31",
       "deadlineText": "2027年01月31日",
       "prize": "10万円",
@@ -7272,6 +7351,21 @@
       "deadline": "2027-01-31",
       "deadlineText": "2027年01月31日",
       "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "ebc8e6e163",
+      "name": "第3回 思い出の賞状コンテスト",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年01月31日",
+      "prize": "3万円",
       "notes": null
     },
     {
@@ -8273,36 +8367,6 @@
       "notes": null
     },
     {
-      "id": "424a2c8773",
-      "name": "第27回 ゼクシィウエディングフォトコンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/zexy-wedding-photo-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/zexy-wedding-photo-2027/",
-      "deadline": "2027-02-28",
-      "deadlineText": "2027年02月28日",
-      "prize": "20万円",
-      "notes": null
-    },
-    {
-      "id": "695421bcd0",
-      "name": "医学生のアトリエ 2026《学生限定》",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/igaku-shoin-atelier-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/igaku-shoin-atelier-2027/",
-      "deadline": "2027-02-28",
-      "deadlineText": "2027年02月28日",
-      "prize": "3万円",
-      "notes": null
-    },
-    {
       "id": "b29f9004c5",
       "name": "第4回 Mr. & Mrs. Abe Arts & Culture Prize 作品募集",
       "sources": [
@@ -8600,6 +8664,21 @@
       "deadline": "2027-03-31",
       "deadlineText": "2027年3月31日",
       "prize": "3万円",
+      "notes": null
+    },
+    {
+      "id": "c19ed37444",
+      "name": "第22回 クボタフォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kubota.co.jp/photocontest/022/index.html",
+      "deadline": "2027-03-31",
+      "deadlineText": "2027年3月31日",
+      "prize": "200,000円",
       "notes": null
     },
     {
