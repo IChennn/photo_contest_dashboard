@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-05T06:44:58Z",
-  "count": 633,
+  "updatedAt": "2026-12-06T06:32:24Z",
+  "count": 641,
   "contests": [
-    {
-      "id": "d243142b15",
-      "name": "フォトコンテスト「わたしの奈良公園」",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.pref.nara.lg.jp/n111/p060029.html",
-      "deadline": "2026-12-05",
-      "deadlineText": "2026年12月5日",
-      "prize": null,
-      "notes": null
-    },
     {
       "id": "36217302e5",
       "name": "ソニーオープンコンテスト 野鳥フォト＆ムービーコンテスト2026",
@@ -4348,6 +4333,21 @@
       "notes": null
     },
     {
+      "id": "9ef32d9568",
+      "name": "αcafe 第16回スペシャルコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://cpn.acafe.msc.sony.jp/info/contest/2027/index.html?s_pid=ac_acafe_top_contest_2027",
+      "deadline": "2027-01-11",
+      "deadlineText": "2027年1月11日",
+      "prize": "50,000円",
+      "notes": null
+    },
+    {
       "id": "f713209b8c",
       "name": "第18回 金山町フォトコンテスト",
       "sources": [
@@ -4454,6 +4454,21 @@
       "deadline": "2027-01-11",
       "deadlineText": "2027年1月11日",
       "prize": "2万円",
+      "notes": null
+    },
+    {
+      "id": "de86dc2b91",
+      "name": "第2回「映える写真を撮って送ろう！」フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.regasu-shinjuku.or.jp/rekihaku/news/112836/",
+      "deadline": "2027-01-11",
+      "deadlineText": "2027年1月11日",
+      "prize": null,
       "notes": null
     },
     {
@@ -5253,6 +5268,21 @@
       "notes": null
     },
     {
+      "id": "9a89d6f63c",
+      "name": "第22回 山都町写真コンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.town.kumamoto-yamato.lg.jp/kankou/kiji00310220/index.html",
+      "deadline": "2027-01-15",
+      "deadlineText": "2027年1月15日",
+      "prize": "3万円",
+      "notes": null
+    },
+    {
       "id": "ff15b78508",
       "name": "一ツ葉フォトコン2026",
       "sources": [
@@ -5745,6 +5775,21 @@
       "deadline": "2027-01-25",
       "deadlineText": "2027年1月25日",
       "prize": "5,000円",
+      "notes": null
+    },
+    {
+      "id": "03b78f75f3",
+      "name": "第36回やわた再発見！観光フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kankou-yawata.org/?event_news=%E7%AC%AC36%E5%9B%9E%E3%82%84%E3%82%8F%E3%81%9F%E5%86%8D%E7%99%BA%E8%A6%8B%EF%BC%81%E8%A6%B3%E5%85%89%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E4%BD%9C%E5%93%81%E5%8B%9F",
+      "deadline": "2027-01-25",
+      "deadlineText": "2027年1月25日",
+      "prize": "3万円",
       "notes": null
     },
     {
@@ -6604,6 +6649,21 @@
       "notes": null
     },
     {
+      "id": "9b9efff8c7",
+      "name": "第10回 あきる野フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.city.akiruno.tokyo.jp/0000021349.html",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": "2万円",
+      "notes": null
+    },
+    {
       "id": "d9159dd661",
       "name": "大磯町観光フォトコンテスト2026-2027(PDF)",
       "sources": [
@@ -6781,6 +6841,21 @@
       "deadline": "2027-01-31",
       "deadlineText": "2027年1月31日",
       "prize": "2万円",
+      "notes": null
+    },
+    {
+      "id": "15aa5b1658",
+      "name": "「いろあふれるし、山梨市。」魅力発掘キャンペーン",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.city.yamanashi.yamanashi.jp/site/everydaylife/19105.html",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": null,
       "notes": null
     },
     {
@@ -7835,6 +7910,21 @@
       "deadline": "2027-02-19",
       "deadlineText": "2027年2月19日",
       "prize": null,
+      "notes": null
+    },
+    {
+      "id": "c699ef9cb5",
+      "name": "第26回 かみかわフォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kamikawa-navi.jp/syun/4034",
+      "deadline": "2027-02-20",
+      "deadlineText": "2027年2月20日",
+      "prize": "1万円",
       "notes": null
     },
     {
@@ -9013,6 +9103,36 @@
       "deadline": "2027-04-30",
       "deadlineText": "2027年4月30日",
       "prize": "1万円",
+      "notes": null
+    },
+    {
+      "id": "c5a0635373",
+      "name": "第22回 志賀高原 ナイス！フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.smartcross.jp/shigakogen-photocon2027/",
+      "deadline": "2027-05-05",
+      "deadlineText": "2027年5月5日",
+      "prize": "5万円",
+      "notes": null
+    },
+    {
+      "id": "cbd958a553",
+      "name": "2026 第10回 天龍峡フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://tenryukyou.com/ad-item/2026-%e7%ac%ac10%e5%9b%9e-%e5%a4%a9%e9%be%8d%e5%b3%a1%e3%83%95%e3%82%a9%e3%83%88%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88-%e4%bd%9c%e5%93%81%e5%8b%9f%e9%9b%86/",
+      "deadline": "2027-05-10",
+      "deadlineText": "2027年5月10日",
+      "prize": null,
       "notes": null
     },
     {
