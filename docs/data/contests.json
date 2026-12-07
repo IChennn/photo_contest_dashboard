@@ -1,240 +1,7 @@
 {
-  "updatedAt": "2026-12-06T06:32:24Z",
-  "count": 641,
+  "updatedAt": "2026-12-07T07:01:13Z",
+  "count": 629,
   "contests": [
-    {
-      "id": "36217302e5",
-      "name": "ソニーオープンコンテスト 野鳥フォト＆ムービーコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://cpn.acafe.msc.sony.jp/info/contest/bird_contest_2026/index.html?s_pid=ac_acafe_karte_bird_contest_2026",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": "50,000円",
-      "notes": null
-    },
-    {
-      "id": "877d7404d6",
-      "name": "旭川空港フォトコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.hokkaido-airports.com/ja/asahikawa/spend/event/7189.html",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": "10,000円",
-      "notes": null
-    },
-    {
-      "id": "7b0cefbf92",
-      "name": "メッツァのクリスマスフォトコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://metsa-hanno.com/event/48174/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "f142182978",
-      "name": "OH!!!能仁寺紅葉まつりフォトコンテスト2026(Instagram)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.instagram.com/oh.hanno_official/p/DfPIft8AWTh/?img_index=1",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "715ac67f29",
-      "name": "箱根強羅公園 わんわんフォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.hakonenavi.jp/gorapark/info/4164/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "a98fb1d89d",
-      "name": "高岡古城公園 秋の紅葉ライトアップ＆フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.takaoka.or.jp/feature/detail_269.html",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": "10,000円",
-      "notes": null
-    },
-    {
-      "id": "22b54b4c3d",
-      "name": "MISIAの里山ミュージアム2026フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        },
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/satoyamabasket-photo-2026/"
-        }
-      ],
-      "entryUrl": "https://www.pref.ishikawa.lg.jp/sizen/ontai/photo_contest2026.html",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "79c7d3ae02",
-      "name": "箕面公園 #R8もみじまつり写真コンクール",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://minohkankou.net/information/momiji-matsuri/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": "5,000円",
-      "notes": null
-    },
-    {
-      "id": "829b7ffd67",
-      "name": "高取山のぼってみいひん？フォトコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://event.city.kobe.lg.jp/event/HgfTf2h0LbuUQ0i6ueMV",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "21b7cdb337",
-      "name": "橿原の空に ブルーインパルス フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://kashihara-naviplaza.com/1283/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "0586e11a1b",
-      "name": "和歌山城フォトコンテスト2026秋(Instagram)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.instagram.com/p/DfHJUsGE8nF/?img_index=1",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "2d514a7a8c",
-      "name": "愛媛県観光写真大賞2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        },
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/okaeri-ehime-photo-2026-2/"
-        }
-      ],
-      "entryUrl": "https://tsukaretara-ehime.jp/post.html",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "0cdd345c35",
-      "name": "やまぐちローカル線Instagramフォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://y-local-ic.jp/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": "2万円",
-      "notes": null
-    },
-    {
-      "id": "fbb90ffbdb",
-      "name": "石橋文化センター 秋バラもみじフォトコンテスト 2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://ishibashi-bunka.jp/rose/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "481d7d6105",
-      "name": "タクミライ　第7回 くまもとたてものづくりフォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://takumiraiphoto.com/",
-      "deadline": "2026-12-06",
-      "deadlineText": "2026年12月6日",
-      "prize": "30,000円",
-      "notes": null
-    },
     {
       "id": "1dc46a4067",
       "name": "プログレードデジタル 鳥フォトコンテスト",
@@ -690,21 +457,6 @@
       "notes": null
     },
     {
-      "id": "ca15fe807e",
-      "name": "第80回 堺市展 作品募集",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/sakai-art-2026/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/sakai-art-2026/",
-      "deadline": "2026-12-11",
-      "deadlineText": "2026年12月11日",
-      "prize": "6万円",
-      "notes": null
-    },
-    {
       "id": "5e0b158ee1",
       "name": "第6回 アッヴィ アートプロジェクト 「PERSPECTIVES（パースペクティブズ）」〜アートで表現。私の新たな可能性〜",
       "sources": [
@@ -717,6 +469,21 @@
       "deadline": "2026-12-11",
       "deadlineText": "2026年12月11日",
       "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "ca15fe807e",
+      "name": "第80回 堺市展 作品募集",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/sakai-art-2026/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/sakai-art-2026/",
+      "deadline": "2026-12-11",
+      "deadlineText": "2026年12月11日",
+      "prize": "6万円",
       "notes": null
     },
     {
@@ -1703,21 +1470,6 @@
       "notes": null
     },
     {
-      "id": "14ccbf81eb",
-      "name": "第61回 中部写真公募展",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/photo-asahi-chubu-2026-2/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/photo-asahi-chubu-2026-2/",
-      "deadline": "2026-12-24",
-      "deadlineText": "2026年12月24日",
-      "prize": "10万円",
-      "notes": null
-    },
-    {
       "id": "254e325377",
       "name": "2028申年 業務用年賀状デザイン募集",
       "sources": [
@@ -1730,6 +1482,21 @@
       "deadline": "2026-12-24",
       "deadlineText": "2026年12月24日",
       "prize": "5万円",
+      "notes": null
+    },
+    {
+      "id": "14ccbf81eb",
+      "name": "第61回 中部写真公募展",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/photo-asahi-chubu-2026-2/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/photo-asahi-chubu-2026-2/",
+      "deadline": "2026-12-24",
+      "deadlineText": "2026年12月24日",
+      "prize": "10万円",
       "notes": null
     },
     {
@@ -3645,6 +3412,10 @@
         {
           "name": "フォトセカイ",
           "url": "https://photosekai.com/post/photocontestlist/"
+        },
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/sony-waowao-photo-2027/"
         }
       ],
       "entryUrl": "https://www.sony.com/ja/SonyInfo/csr/eco/spotlight/waowao/photocontest.html",
@@ -4153,21 +3924,6 @@
       "notes": null
     },
     {
-      "id": "cf0b4e3223",
-      "name": "第10回 考古学写真甲子園「古墳のある風景」を撮ろう Ⅷ《小・中・高校生、学生限定》",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/kashikoken-archaeological-photo-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/kashikoken-archaeological-photo-2027/",
-      "deadline": "2027-01-08",
-      "deadlineText": "2027年01月08日",
-      "prize": null,
-      "notes": null
-    },
-    {
       "id": "f34f63b3e3",
       "name": "第8回 丹波アートコンペティション",
       "sources": [
@@ -4180,6 +3936,21 @@
       "deadline": "2027-01-08",
       "deadlineText": "2027年01月08日",
       "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "cf0b4e3223",
+      "name": "第10回 考古学写真甲子園「古墳のある風景」を撮ろう Ⅷ《小・中・高校生、学生限定》",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/kashikoken-archaeological-photo-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/kashikoken-archaeological-photo-2027/",
+      "deadline": "2027-01-08",
+      "deadlineText": "2027年01月08日",
+      "prize": null,
       "notes": null
     },
     {
@@ -5637,6 +5408,21 @@
         }
       ],
       "entryUrl": "https://www.city.daito.lg.jp/site/miryoku/74397.html",
+      "deadline": "2027-01-22",
+      "deadlineText": "2027年1月22日",
+      "prize": null,
+      "notes": null
+    },
+    {
+      "id": "6894506db6",
+      "name": "フォトコンテスト2026『秋冬の那珂川』",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.city.nakagawa.lg.jp/soshiki/48/photocontest2026.html",
       "deadline": "2027-01-22",
       "deadlineText": "2027年1月22日",
       "prize": null,
@@ -7399,36 +7185,6 @@
       "notes": null
     },
     {
-      "id": "9837d9783e",
-      "name": "第19回 「鉄鋼スラグ製品と海と森」アートコンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/",
-      "deadline": "2027-01-31",
-      "deadlineText": "2027年01月31日",
-      "prize": "10万円",
-      "notes": null
-    },
-    {
-      "id": "ebc8e6e163",
-      "name": "第3回 思い出の賞状コンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/",
-      "deadline": "2027-01-31",
-      "deadlineText": "2027年01月31日",
-      "prize": "3万円",
-      "notes": null
-    },
-    {
       "id": "01a880e70f",
       "name": "新進アーティスト作品展 vol.25　Art Generation 2027",
       "sources": [
@@ -7438,6 +7194,21 @@
         }
       ],
       "entryUrl": "https://compe.japandesign.ne.jp/rose-theatre-art-generation-2027/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年01月31日",
+      "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "9837d9783e",
+      "name": "第19回 「鉄鋼スラグ製品と海と森」アートコンテスト",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/slg-umi-mori-2027/",
       "deadline": "2027-01-31",
       "deadlineText": "2027年01月31日",
       "prize": "10万円",
@@ -7456,6 +7227,21 @@
       "deadline": "2027-01-31",
       "deadlineText": "2027年01月31日",
       "prize": "10万円",
+      "notes": null
+    },
+    {
+      "id": "ebc8e6e163",
+      "name": "第3回 思い出の賞状コンテスト",
+      "sources": [
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/"
+        }
+      ],
+      "entryUrl": "https://compe.japandesign.ne.jp/sasagawa-omoide-shoujou-2027/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年01月31日",
+      "prize": "3万円",
       "notes": null
     },
     {
@@ -8247,6 +8033,21 @@
       "notes": null
     },
     {
+      "id": "9b3470fde5",
+      "name": "わたらせ渓谷鐵道各駅イルミネーションフォトコンテスト2026",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://16106midori.jp/recommend/9582/",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "8353671224",
       "name": "栃木市フォトフェス2026(後期)",
       "sources": [
@@ -8649,6 +8450,21 @@
       "deadline": "2027-03-10",
       "deadlineText": "2027年03月10日",
       "prize": null,
+      "notes": null
+    },
+    {
+      "id": "71622672a3",
+      "name": "徳島の鉄道写真コンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.photo-asahi.com/contest/309/1612/entry/",
+      "deadline": "2027-03-11",
+      "deadlineText": "2027年3月11日",
+      "prize": "10,000円",
       "notes": null
     },
     {
