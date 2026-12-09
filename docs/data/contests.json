@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T10:18:52Z",
-  "count": 627,
+  "updatedAt": "2026-12-09T10:22:04Z",
+  "count": 636,
   "contests": [
     {
       "id": "1891a44a92",
@@ -3102,6 +3102,21 @@
       "notes": null
     },
     {
+      "id": "1143e91a13",
+      "name": "桜十字・サンクス・イルミネーション2026 フォトコン(Instagram)",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.instagram.com/sj.photocon/p/DgMSYrsFOOl/?img_index=1",
+      "deadline": "2026-12-31",
+      "deadlineText": "2026年12月31日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "896ce8c90d",
       "name": "おおいた光のファンタジー2026 Instagramフォトコンテスト",
       "sources": [
@@ -4337,6 +4352,21 @@
       "notes": null
     },
     {
+      "id": "d362788712",
+      "name": "GOOPASS フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://app.goopass.jp/lp/photo-contest-entry-1?utm_source=goopass&utm_medium=home_slider&utm_campaign=photo-contest-entry-1",
+      "deadline": "2027-01-12",
+      "deadlineText": "2027年1月12日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "b4de0bbc8f",
       "name": "昭和村観光フォトコンテスト2026",
       "sources": [
@@ -4612,6 +4642,21 @@
       "deadline": "2027-01-15",
       "deadlineText": "2027年1月15日",
       "prize": "5万円",
+      "notes": null
+    },
+    {
+      "id": "07bd12c158",
+      "name": "北斗光回廊～トラピスト通り並木道ライトアップ～ フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.city.hokuto.hokkaido.jp/docs/2828.html",
+      "deadline": "2027-01-15",
+      "deadlineText": "2027年1月15日",
+      "prize": null,
       "notes": null
     },
     {
@@ -5354,21 +5399,6 @@
       "notes": null
     },
     {
-      "id": "5d6f35f35a",
-      "name": "雪の造形フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.kodomo.or.jp/news/20261203_3902.php",
-      "deadline": "2027-01-24",
-      "deadlineText": "2027年1月24日",
-      "prize": null,
-      "notes": null
-    },
-    {
       "id": "38863124b8",
       "name": "多摩ニュータウンフォトコンテスト",
       "sources": [
@@ -5384,6 +5414,21 @@
       "notes": null
     },
     {
+      "id": "8086e7a3c1",
+      "name": "八丈島フォトコンテスト2026 冬",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261208/",
+      "deadline": "2027-01-24",
+      "deadlineText": "2027年1月24日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "bcf6ab2a96",
       "name": "第33回 福島潟フォトコンテスト",
       "sources": [
@@ -5396,6 +5441,21 @@
       "deadline": "2027-01-24",
       "deadlineText": "2027年1月24日",
       "prize": "5万円",
+      "notes": null
+    },
+    {
+      "id": "5d6f35f35a",
+      "name": "雪の造形フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kodomo.or.jp/news/20261203_3902.php",
+      "deadline": "2027-01-24",
+      "deadlineText": "2027年1月24日",
+      "prize": null,
       "notes": null
     },
     {
@@ -7429,6 +7489,21 @@
       "notes": null
     },
     {
+      "id": "7e4b433a0b",
+      "name": "ふなばし冬ほたるミラージュ2026 イルミネーションフォトキャンペーン",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://funabashi.mypl.net/article/winter-hotaru_funabashi",
+      "deadline": "2027-02-14",
+      "deadlineText": "2027年2月14日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "e04bf23eca",
       "name": "とよはしキラキラ☆イルミネーション2026",
       "sources": [
@@ -8176,6 +8251,21 @@
       "notes": null
     },
     {
+      "id": "c8964f5ca8",
+      "name": "魚の棚商店街 大漁旗フォトコンテスト 2026・2027",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.uonotana.or.jp/%E5%A4%A7%E6%BC%81%E6%97%97%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E9%96%8B%E5%82%AC%EF%BC%81.html",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": "30,000円",
+      "notes": null
+    },
+    {
       "id": "b25b09c069",
       "name": "けやきライトパレードフォトコンテスト2026",
       "sources": [
@@ -8431,6 +8521,21 @@
       "notes": null
     },
     {
+      "id": "4832764c04",
+      "name": "2027そうじゃ吉備路マラソン フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.city.soja.okayama.jp/soshiki/17/22678.html",
+      "deadline": "2027-03-12",
+      "deadlineText": "2027年3月12日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "078d3bada4",
       "name": "えにわずっとフォトコン2026(Instagram)",
       "sources": [
@@ -8623,6 +8728,21 @@
       "deadline": "2027-03-31",
       "deadlineText": "2027年3月31日",
       "prize": "20,000円",
+      "notes": null
+    },
+    {
+      "id": "62b30a9f13",
+      "name": "Moving Inn フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://moving-inn.com/news/muhyo-photocontest",
+      "deadline": "2027-03-31",
+      "deadlineText": "2027年3月31日",
+      "prize": null,
       "notes": null
     },
     {
@@ -8882,6 +9002,21 @@
       "deadline": "2027-04-30",
       "deadlineText": "2027年4月30日",
       "prize": "1万円",
+      "notes": null
+    },
+    {
+      "id": "d6010473fe",
+      "name": "たんばらスキーパークInstagramフォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.tambara.co.jp/winter/contest/",
+      "deadline": "2027-05-05",
+      "deadlineText": "2027年5月5日",
+      "prize": null,
       "notes": null
     },
     {
