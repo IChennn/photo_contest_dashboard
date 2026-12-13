@@ -1,37 +1,7 @@
 {
-  "updatedAt": "2026-12-12T14:05:47Z",
+  "updatedAt": "2026-12-13T12:22:26Z",
   "count": 642,
   "contests": [
-    {
-      "id": "8957f23f29",
-      "name": "中山道鵜沼宿まつり フォトコンテスト(PDF)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/028/479/8fotokonnoubo.pdf",
-      "deadline": "2026-12-12",
-      "deadlineText": "2026年12月12日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "7007f045b8",
-      "name": "くまもと花博2026フォトコンテスト(Instagram)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.instagram.com/p/Df9a1ehmr_G/?img_index=1",
-      "deadline": "2026-12-12",
-      "deadlineText": "2026年12月12日",
-      "prize": null,
-      "notes": null
-    },
     {
       "id": "9c15b1cca7",
       "name": "NiSi LANDSCAPE PHOTO CONTEST 2027",
@@ -7887,6 +7857,21 @@
       "notes": null
     },
     {
+      "id": "4a471e0bb5",
+      "name": "まいにちにゃんこ2028 猫のお写真大募集",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.nekobu.com/blog/2026/12/2028.html",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "38127f4179",
       "name": "神社仏閣フォトコンテスト",
       "sources": [
@@ -8937,6 +8922,21 @@
       "entryUrl": "https://compe.japandesign.ne.jp/wacca-art-2027/",
       "deadline": "2027-03-31",
       "deadlineText": "2027年03月31日",
+      "prize": "30万円",
+      "notes": null
+    },
+    {
+      "id": "bc2d904ff6",
+      "name": "Kenko Filters Photography Awards 2027",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.kenko-tokina.co.jp/contest/kfpa/2027/",
+      "deadline": "2027-04-10",
+      "deadlineText": "2027年4月10日",
       "prize": "30万円",
       "notes": null
     },
