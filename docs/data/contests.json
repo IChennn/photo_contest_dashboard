@@ -1,37 +1,7 @@
 {
-  "updatedAt": "2026-12-23T05:18:51Z",
-  "count": 624,
+  "updatedAt": "2026-12-24T05:24:29Z",
+  "count": 628,
   "contests": [
-    {
-      "id": "f66143d4b3",
-      "name": "秋のTOKYO Instagramフォトコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.tokyo-park.or.jp/special/insta-autumn2026/index.html",
-      "deadline": "2026-12-23",
-      "deadlineText": "2026年12月23日",
-      "prize": "30,000円",
-      "notes": null
-    },
-    {
-      "id": "76c2f05478",
-      "name": "池田市 Instagram投稿フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.city.ikeda.osaka.jp/soshiki/siminseikatsu/citypro/citypromo/21595.html",
-      "deadline": "2026-12-23",
-      "deadlineText": "2026年12月23日",
-      "prize": "5,000円",
-      "notes": null
-    },
     {
       "id": "f53efae031",
       "name": "第18回 にっこり写真コンクール",
@@ -3339,6 +3309,21 @@
       "notes": null
     },
     {
+      "id": "306844ca55",
+      "name": "川津公民館イルミネーション フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://matsue-city-kouminkan.jp/kawatu/info/doc/2026122100037/",
+      "deadline": "2027-01-13",
+      "deadlineText": "2027年1月13日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "a0dcb41d1e",
       "name": "第2回 大田原の魅力“彩（さい）”発見フォトコンテスト",
       "sources": [
@@ -4840,6 +4825,40 @@
       "notes": null
     },
     {
+      "id": "e7df219bfe",
+      "name": "第18回 惑星地球フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        },
+        {
+          "name": "登竜門",
+          "url": "https://compe.japandesign.ne.jp/wakusei-chikyu-photo-2027/"
+        }
+      ],
+      "entryUrl": "https://www.photo.geosociety.jp/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": "5万円",
+      "notes": null
+    },
+    {
+      "id": "bf101308d1",
+      "name": "「ジオ鉄」写真募集(第18回 惑星地球フォトコンテスト)",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://fukadaken.or.jp/geo-tetsu/?p=3645",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": "1万円",
+      "notes": null
+    },
+    {
       "id": "fd92394247",
       "name": "あかびらまちづくりフォトコンテスト2026",
       "sources": [
@@ -5070,6 +5089,21 @@
       "deadline": "2027-01-31",
       "deadlineText": "2027年1月31日",
       "prize": null,
+      "notes": null
+    },
+    {
+      "id": "963c4b13e9",
+      "name": "見つけた、栗駒山麓。フォトコンテスト2026",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.smartcross.jp/yukkurikurikoma/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": "20,000円",
       "notes": null
     },
     {
@@ -6416,21 +6450,6 @@
       "notes": null
     },
     {
-      "id": "e7df219bfe",
-      "name": "第18回 惑星地球フォトコンテスト",
-      "sources": [
-        {
-          "name": "登竜門",
-          "url": "https://compe.japandesign.ne.jp/wakusei-chikyu-photo-2027/"
-        }
-      ],
-      "entryUrl": "https://compe.japandesign.ne.jp/wakusei-chikyu-photo-2027/",
-      "deadline": "2027-01-31",
-      "deadlineText": "2027年01月31日",
-      "prize": "5万円",
-      "notes": null
-    },
-    {
       "id": "8e0bc69bf0",
       "name": "第3回 日本農業新聞 学生写真コンテスト　後期《小・中・高校生、学生限定》",
       "sources": [
@@ -6518,6 +6537,21 @@
       "deadline": "2027-02-02",
       "deadlineText": "2027年2月2日",
       "prize": "3万円",
+      "notes": null
+    },
+    {
+      "id": "921d1664cb",
+      "name": "第4回 色彩フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://colorist.or.jp/%E7%AC%AC4%E5%9B%9E%E8%89%B2%E5%BD%A9%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E4%BD%9C%E5%93%81%E5%8B%9F%E9%9B%86/",
+      "deadline": "2027-02-03",
+      "deadlineText": "2027年2月3日",
+      "prize": null,
       "notes": null
     },
     {
@@ -9301,6 +9335,21 @@
       "notes": null
     },
     {
+      "id": "5b94730bbc",
+      "name": "令和10年版カレンダー「ふるさと日立」掲載写真募集",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.civic.jp/event.php?mode=detail&f=3&code=69",
+      "deadline": "2027-09-01",
+      "deadlineText": "2027年9月1日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "51d1a1be32",
       "name": "JA信州うえだ 2028年版オリジナルカレンダー 写真募集",
       "sources": [
@@ -9373,6 +9422,21 @@
       "deadline": "2027-09-30",
       "deadlineText": "2027年9月30日",
       "prize": "5,000円",
+      "notes": null
+    },
+    {
+      "id": "c817e04f03",
+      "name": "2027 はたおりぬま公園フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.nishiki-kou.jp/event/%E3%80%8C2027-%E3%81%AF%E3%81%9F%E3%81%8A%E3%82%8A%E3%81%AC%E3%81%BE%E5%85%AC%E5%9C%92%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E3%80%8D%E3%82%92%E9%96%8B%E5%82%AC/",
+      "deadline": "2027-10-27",
+      "deadlineText": "2027年10月27日",
+      "prize": null,
       "notes": null
     },
     {
