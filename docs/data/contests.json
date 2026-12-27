@@ -1,97 +1,7 @@
 {
-  "updatedAt": "2026-12-26T05:06:00Z",
-  "count": 606,
+  "updatedAt": "2026-12-27T04:54:01Z",
+  "count": 607,
   "contests": [
-    {
-      "id": "03f7d08242",
-      "name": "第9回 群馬県立多々良沼公園 フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://tataranuma.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%ac%ac9%e5%9b%9e%e3%80%80%e7%9c%8c%e7%ab%8b%e5%a4%9a%e3%80%85%e8%89%af%e6%b2%bc%e5%85%ac%e5%9c%92%e3%83%95%e3%82%a9%e3%83%88%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88%e5%8b%9f%e9%9b%86/",
-      "deadline": "2026-12-26",
-      "deadlineText": "2026年12月26日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "c3d2efb63d",
-      "name": "第18回 成田四季彩祭写真コンテスト2026～2027(秋の部)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.nrtk.jp/gallery/contest/index.html",
-      "deadline": "2026-12-26",
-      "deadlineText": "2026年12月26日",
-      "prize": "50,000円",
-      "notes": null
-    },
-    {
-      "id": "cd7ccc6e0b",
-      "name": "サンライズ九十九里フォトコンテスト(第3回)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.sunrise99.jp/news/detail.php?id=940",
-      "deadline": "2026-12-26",
-      "deadlineText": "2026年12月26日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "dbf9e0989c",
-      "name": "新潟空港フォトコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://niigata-airport-building.jp/photo-contest-2026/",
-      "deadline": "2026-12-26",
-      "deadlineText": "2026年12月26日",
-      "prize": "15,000円",
-      "notes": null
-    },
-    {
-      "id": "8f250bd5df",
-      "name": "神戸ウォーターフロント イルミネーション フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://kobewaterfront.com/events/photocon26",
-      "deadline": "2026-12-26",
-      "deadlineText": "2026年12月26日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "1ce3e58656",
-      "name": "淀江の四季フォトコンテスト2026",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.yonagobunka.net/hakuhounooka/park/news/c199/",
-      "deadline": "2026-12-26",
-      "deadlineText": "2026年12月26日",
-      "prize": null,
-      "notes": null
-    },
     {
       "id": "f97735c604",
       "name": "秋冬の彩りフォトコンテスト(Instagram)",
@@ -2198,6 +2108,21 @@
       "notes": null
     },
     {
+      "id": "9d0ef903bf",
+      "name": "愛犬・愛猫の「幸せフォト」コンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://sippo.asahi.com/ppw/article/17148965",
+      "deadline": "2027-01-10",
+      "deadlineText": "2027年1月10日",
+      "prize": "10,000円",
+      "notes": null
+    },
+    {
       "id": "dfe3017846",
       "name": "会津美里フォトコンテスト2026",
       "sources": [
@@ -3448,6 +3373,21 @@
       "notes": null
     },
     {
+      "id": "8621d79ff4",
+      "name": "第6回 おんでこイルミネーションフォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://oasissado.localinfo.jp/",
+      "deadline": "2027-01-16",
+      "deadlineText": "2027年1月16日",
+      "prize": "5,000円",
+      "notes": null
+    },
+    {
       "id": "221d4a0b40",
       "name": "パロマ笑顔プロジェクト 第11回フォトコンテスト",
       "sources": [
@@ -3670,6 +3610,21 @@
       "deadline": "2027-01-19",
       "deadlineText": "2027年1月19日",
       "prize": null,
+      "notes": null
+    },
+    {
+      "id": "58363ca4d5",
+      "name": "第29回 動物ナビちゃんぴおん 2027未 お正月選手権 新春フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://donavi.ne.jp/shop/e/enew2027/",
+      "deadline": "2027-01-19",
+      "deadlineText": "2027年1月19日",
+      "prize": "5,000円",
       "notes": null
     },
     {
@@ -5966,6 +5921,21 @@
       "notes": null
     },
     {
+      "id": "029d3a8aa7",
+      "name": "第3回かまえ〝まるっと″フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://digitalkouhou-saiki.jp/all/%E7%AC%AC%EF%BC%93%E5%9B%9E%E3%81%8B%E3%81%BE%E3%81%88%E3%81%BE%E3%82%8B%E3%81%A3%E3%81%A8%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E9%96%8B%E5%82%AC/",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027年1月31日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "dc11d66519",
       "name": "指スカフォトコン2026",
       "sources": [
@@ -6455,6 +6425,21 @@
         }
       ],
       "entryUrl": "https://funabashi.mypl.net/article/winter-hotaru_funabashi",
+      "deadline": "2027-02-14",
+      "deadlineText": "2027年2月14日",
+      "prize": null,
+      "notes": null
+    },
+    {
+      "id": "ee93770fea",
+      "name": "あさひプライム フォトコンテスト2027",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://asahivalley.jp/winter/info/1224/",
       "deadline": "2027-02-14",
       "deadlineText": "2027年2月14日",
       "prize": null,
@@ -7115,6 +7100,21 @@
       "deadline": "2027-02-28",
       "deadlineText": "2027年2月28日",
       "prize": null,
+      "notes": null
+    },
+    {
+      "id": "f56f62a134",
+      "name": "2026年ピクティア冬のフォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://contest.pictier.com/2026winter/",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": "1万円",
       "notes": null
     },
     {
@@ -8060,6 +8060,21 @@
       "deadline": "2027-03-31",
       "deadlineText": "2027年3月31日",
       "prize": "200,000円",
+      "notes": null
+    },
+    {
+      "id": "a49911d199",
+      "name": "2028年版「犬めくり」、「猫めくり」カレンダー掲載写真募集",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://ondori-books.jp/info/S9JsV7bR",
+      "deadline": "2027-03-31",
+      "deadlineText": "2027年3月31日",
+      "prize": null,
       "notes": null
     },
     {
