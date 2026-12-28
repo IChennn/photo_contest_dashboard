@@ -1,127 +1,7 @@
 {
-  "updatedAt": "2026-12-27T04:54:01Z",
-  "count": 607,
+  "updatedAt": "2026-12-28T05:22:03Z",
+  "count": 603,
   "contests": [
-    {
-      "id": "f97735c604",
-      "name": "秋冬の彩りフォトコンテスト(Instagram)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.instagram.com/p/Dfyyjj-GiNn/?img_index=1",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": "5,000円",
-      "notes": null
-    },
-    {
-      "id": "9e7a7f6d67",
-      "name": "第3回 にちやまフォトコンテスト(Instagram)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.instagram.com/p/DgByik3Cd5X/?img_index=1",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": "15,000円",
-      "notes": null
-    },
-    {
-      "id": "a44ac6c3f9",
-      "name": "2026 西部緑道イルミネーションフォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://yashirokita.com/machi/photocon/illumiphoto.html",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": "5,000円",
-      "notes": null
-    },
-    {
-      "id": "d448d96ce3",
-      "name": "ぎふ清流里山公園 里山イルミネーション2026 Instagram フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://satoyama-park.gifu.jp/event/20261024-2.html",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "7e28097113",
-      "name": "2026年度 愛知県森林公園「四季の風景写真展」作品募集",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.pref.aichi.jp/press-release/shinrin-202603.html",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "4d93f1efbb",
-      "name": "まつばらイルミ2026 フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://sites.google.com/smart.jcci.or.jp/matsubara-city-illumi-event/%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": null,
-      "notes": null
-    },
-    {
-      "id": "f67a82c5f4",
-      "name": "あなたと広島トヨタの思い出フォトコンテスト",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.hiroshima-toyota.co.jp/90th_anniversary/photo_contest",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": "2万円",
-      "notes": null
-    },
-    {
-      "id": "f3e17b5b3e",
-      "name": "SORACOフォトコンテスト(Instagram)",
-      "sources": [
-        {
-          "name": "フォトセカイ",
-          "url": "https://photosekai.com/post/photocontestlist/"
-        }
-      ],
-      "entryUrl": "https://www.instagram.com/p/DfmUx_PkpEM/",
-      "deadline": "2026-12-27",
-      "deadlineText": "2026年12月27日",
-      "prize": null,
-      "notes": null
-    },
     {
       "id": "b45e4d5d2d",
       "name": "第63回 観光のしおがま写真コンクール",
@@ -7178,6 +7058,21 @@
       "notes": null
     },
     {
+      "id": "763805390f",
+      "name": "松島ハーバーライト2027 フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://rikyu-m.com/harbor-lights/",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": "20,000円",
+      "notes": null
+    },
+    {
       "id": "752dee901c",
       "name": "#セリオンフォトコン2026",
       "sources": [
@@ -7403,6 +7298,21 @@
       "notes": null
     },
     {
+      "id": "650a20dc7a",
+      "name": "chita wan フォトコンテスト",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.chitamaru.jp/art/11478/",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": null,
+      "notes": null
+    },
+    {
       "id": "9992f24588",
       "name": "＃名張感動 投稿キャンペーン2026(冬編)",
       "sources": [
@@ -7445,6 +7355,21 @@
       "deadline": "2027-02-28",
       "deadlineText": "2027年2月28日",
       "prize": "15,000円",
+      "notes": null
+    },
+    {
+      "id": "c071293c48",
+      "name": "天橋立フォトコンテスト 2027 Winter Photogenic(Instagram)",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.instagram.com/p/DhZxJ6Htej0/?hl=ja",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": "15万円",
       "notes": null
     },
     {
@@ -7505,6 +7430,21 @@
       "deadline": "2027-02-28",
       "deadlineText": "2027年2月28日",
       "prize": "20,000円",
+      "notes": null
+    },
+    {
+      "id": "5a8bd6648a",
+      "name": "和歌山城カレンダープロジェクト2028 冬の写真募集(Instagram)",
+      "sources": [
+        {
+          "name": "フォトセカイ",
+          "url": "https://photosekai.com/post/photocontestlist/"
+        }
+      ],
+      "entryUrl": "https://www.instagram.com/p/DhXN1QISS7L/",
+      "deadline": "2027-02-28",
+      "deadlineText": "2027年2月28日",
+      "prize": null,
       "notes": null
     },
     {
